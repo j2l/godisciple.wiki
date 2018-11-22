@@ -11,8 +11,8 @@
 Some teams use Agile development, which requires no design document at all. 
 
 From AgileManifesto.org, we follow these principles:
-* Our highest priority is to satisfy the customer through early and continuous delivery of valuable software.
-* Welcome changing requirements, even late in development. Agile processes harness change for the customer's competitive advantage.
+* Our highest priority is to satisfy the user through early and continuous delivery of valuable software.
+* Welcome changing requirements, even late in development. Agile processes harness change for the app's competitive advantage.
 * Deliver working software frequently, from a couple of weeks to a couple of months, with a preference to the shorter timescale.
 * Business people and developers must work together daily throughout the project.
 * Build projects around motivated individuals. Give them the environment and support they need, and trust them to get the job done.
