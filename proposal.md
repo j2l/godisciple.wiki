@@ -1,0 +1,1 @@
+A five- to 20-page document that provides a more in-depth view of the potential game than a concept document
