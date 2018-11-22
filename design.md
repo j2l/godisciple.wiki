@@ -1,4 +1,12 @@
-# v0.0
+# v0.1 Sections to copy
+## World design (overall backstory, setting, and theme of the game)
+## System design (rules and underlying mathematical patterns)
+## Content design (characters, items, puzzles, and missions)
+## Game writing (writing of dialogue, text, and story within the game world)
+## Level design (crafting of levels in a game, like maps and placement of objects and challenges)
+## UI (how the player interacts with the game, and how the player receives information and feedback from the game)
+
+# v0.0 Principles
  A “living” document that is continuously undergoing revision, it contains the entire design vision for the game. It may be in a document file or in a wiki. 
 Some teams use Agile development, which requires no design document at all. 
 
