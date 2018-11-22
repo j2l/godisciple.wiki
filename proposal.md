@@ -1,1 +1,7 @@
 A five- to 20-page document that provides a more in-depth view of the potential game than a concept document
+## Includes:
+introductory paragraph, 
+a demographic breakdown, 
+a gameplay summary, 
+a feature list, and 
+a [[feature-list breakout|features]]
