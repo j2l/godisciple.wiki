@@ -1,10 +1,22 @@
+# Pitch
+stories and real life christian love challenges through chatbots.
+
+[[Platforms|platforms]]
+
+[[Core Statements|core]]
+
+[[Concept Doc|concept]]
+
+[[App Proposal|proposal]]
 
 [[Feature List|features]]
 
-Balancing the prototype
+[[Competitive Analysis|competition]]
 
-Mechanics
+[[GDD, Game Design Document|design]]
 
-Avatar
+[[TDD, Technical Design Document|design]]
 
-Concept Doc
+[[Prototype|prototyping]]
+
+
