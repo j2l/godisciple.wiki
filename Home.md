@@ -1,5 +1,4 @@
-# Pitch
-stories and real life christian love challenges through chatbots.
+# Stories and real life christian love challenges through chatbots.
 
 [[Platforms|platforms]]
 
