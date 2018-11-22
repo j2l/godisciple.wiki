@@ -10,6 +10,9 @@
  A “living” document that is continuously undergoing revision, it contains the entire design vision for the game. It may be in a document file or in a wiki. 
 Some teams use Agile development, which requires no design document at all. 
 
+Story + MDA (mechanics-dynamics-aesthetics): We create aesthetic models for various types of gameplay. Aesthetics don’t refer to the looks of the game but rather the emotional response we hope to evoke in the players through the game dynamics.
+If mechanics are the rules and dynamics are the play of the game, then aesthetics are typically the fun experienced by playing. Let's design FUN!
+
 From AgileManifesto.org, we follow these principles:
 * Our highest priority is to satisfy the user through early and continuous delivery of valuable software.
 * Welcome changing requirements, even late in development. Agile processes harness change for the app's competitive advantage.
