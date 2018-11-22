@@ -15,7 +15,7 @@ stories and real life christian love challenges through chatbots.
 
 [[GDD, Game Design Document|design]]
 
-[[TDD, Technical Design Document|design]]
+[[TDD, Technical Design Document|tech design]]
 
 [[Prototype|prototyping]]
 
