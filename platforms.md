@@ -1,0 +1,1 @@
+Anything (chat service, web app, built app, game) that can interpret Javascript and has network capabilities for text chat (websockets, TCP ping, etc).
